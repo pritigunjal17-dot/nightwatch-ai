@@ -71,4 +71,3 @@ def run_health_scan(repo_url, branch=None, token=None):
             else "Critical"
         )
     }
-# TODO: Test NightWatch AI issue detection
